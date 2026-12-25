@@ -1,13 +1,13 @@
 # Hola, soy Jorge Leonardo Loreto
 
 <div align="center">
-  <a href="https://jloreto9.github.io/jloreto9/"><img src="https://img.shields.io/badge/CV_Web_ATS-GitHub_Pages-0F5132.svg?style=for-the-badge&logo=github&logoColor=white" alt="CV Web ATS"></a>
+  <a href="https://jloreto9.github.io/jloreto9/"><img src="https://img.shields.io/badge/Portafolio_Web-GitHub_Pages-0F5132.svg?style=for-the-badge&logo=github&logoColor=white" alt="Portafolio Web"></a>
   <a href="https://www.linkedin.com/in/jorgeloreto/"><img src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jloreto9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </div>
 
 <div align="center" style="margin-top: 10px;">
-  <b>Descargar CV (Formato ATS · 2 páginas):</b>
+  <b>Descargar CV:</b>
   <a href="https://raw.githubusercontent.com/jloreto9/jloreto9/main/cv-es.pdf">Español (PDF)</a> |
   <a href="https://raw.githubusercontent.com/jloreto9/jloreto9/main/cv-en.pdf">English (PDF)</a> |
   <a href="https://raw.githubusercontent.com/jloreto9/jloreto9/main/cv-fr.pdf">Français (PDF)</a>

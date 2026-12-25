@@ -245,13 +245,17 @@ def verify_pdfs_and_sources() -> list[str]:
             if leak in full_norm:
                 errors.append(f"cv-{lang}.pdf: cross-language leak '{leak}'")
 
-    # Audit index.html (without base64 blob) and README.md for privacy rules
+    # Audit index.html (without base64 blob or comments) and README.md for privacy & clean UI rules
     for fname in ("index.html", "README.md"):
         content = (REPO_ROOT / fname).read_text(encoding="utf-8")
-        cleaned = re.sub(r"data:image/[^;]+;base64,[A-Za-z0-9+/=]+", "", content).lower()
+        cleaned = re.sub(r"data:image/[^;]+;base64,[A-Za-z0-9+/=]+", "", content)
+        no_comments = re.sub(r"/\*.*?\*/|<!--.*?-->", "", cleaned, flags=re.DOTALL)
+        cleaned_lower = no_comments.lower()
         for bad in FORBIDDEN_GLOBAL:
-            if bad in cleaned:
+            if bad in cleaned_lower:
                 errors.append(f"{fname}: contains forbidden term/URL '{bad}'")
+        if re.search(r"\bats\b", no_comments, flags=re.IGNORECASE):
+            errors.append(f"{fname}: exposes 'ATS' meta-label in user-facing UI/metadata")
 
     return errors
 
